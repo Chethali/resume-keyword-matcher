@@ -1,0 +1,4 @@
+Skills: C++, Python, Data Structures, Machine Learning, SQL
+
+Experience:
+Built projects using C++ and Python including search engines and inventory systems.
